@@ -1,0 +1,4 @@
+loan data.csv
+__pycache__/
+*.pyc
+.venv/
